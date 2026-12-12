@@ -1,0 +1,14 @@
+{
+  "name": "milo-s-pk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local Fastify server and video-source adapters",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
