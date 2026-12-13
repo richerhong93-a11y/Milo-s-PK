@@ -10,7 +10,7 @@
 npm start
 ```
 
-本地默认监听 `127.0.0.1:9988`。管理页：`http://127.0.0.1:9988/website/`；健康检查：`http://127.0.0.1:9988/check`。部署平台设置 `PORT` 时，服务自动使用该端口并监听 `0.0.0.0`；也可用 `DEV_HTTP_PORT` 覆盖端口、用 `DEV_HTTP_HOST` 覆盖监听地址。
+默认监听 `127.0.0.1:9988`。管理页：`http://127.0.0.1:9988/website/`；健康检查：`http://127.0.0.1:9988/check`。可用 `DEV_HTTP_PORT` 改端口，例如 `DEV_HTTP_PORT=10088 npm start`。
 
 作为宿主应用的内嵌 Node 模块时，宿主应调用导出的 `start(config)`，退出时调用 `stop()`；本仓库的 `node index.js` 则使用 `index.config.js` 中的默认配置独立启动。
 
